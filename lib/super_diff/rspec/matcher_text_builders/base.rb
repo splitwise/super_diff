@@ -5,13 +5,11 @@ module SuperDiff
     module MatcherTextBuilders
       class Base
         def initialize(
-          actual:,
           expected_for_failure_message:,
           expected_for_description:,
           expected_action_for_failure_message:,
           expected_action_for_description:
         )
-          @actual = actual
           @expected_for_failure_message = expected_for_failure_message
           @expected_for_description = expected_for_description
           @expected_action_for_failure_message =
@@ -22,7 +20,8 @@ module SuperDiff
           @template = MatcherTextTemplate.new
         end
 
-        def call(negated:)
+        def call(actual:, negated:)
+          @actual = actual
           @negated = negated
 
           fill_template
