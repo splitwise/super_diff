@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Bug fixes
+
+- Defer formatting the actual value until RSpec renders a failure. [#322](https://github.com/splitwise/super_diff/pull/322) by [@babyakd](https://github.com/babyakd)
+
 ### Other changes
 - Fixed "Using parts of SuperDiff directly" documentation. [#313](https://github.com/splitwise/super_diff/pull/313)
 - Allow diff-lcs 2. [#317](https://github.com/splitwise/super_diff/pull/317) by [@andrewfader](https://github.com/andrewfader)
