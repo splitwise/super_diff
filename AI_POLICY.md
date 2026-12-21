@@ -16,6 +16,6 @@ Content written for other contributors (such as issues, PRs, and comments) **mus
 
 You may cite generated text, but you must label it and separate it from your own writing. Quotation and "details" sections are acceptable methods of separation.
 
-## Licensing
+## Copyright
 
-As with non-generated code, contributions are governed by this repository's [license](LICENSE.md).
+As with non-generated code, contributions are governed by this repository's [license](LICENSE.md). You are responsible for ensuring that any code you submit is compatible with the license, whether or not it's AI-generated.
