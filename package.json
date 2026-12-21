@@ -8,7 +8,7 @@
     "setup-git-hooks": "husky install"
   },
   "devDependencies": {
-    "@lavamoat/allow-scripts": "^3.4.3",
+    "@lavamoat/allow-scripts": "^5.1.1",
     "husky": "^8.0.3"
   },
   "packageManager": "yarn@3.4.1",
