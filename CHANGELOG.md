@@ -5,6 +5,7 @@
 ### Bug fixes
 
 - Defer formatting the actual value until RSpec renders a failure. [#322](https://github.com/splitwise/super_diff/pull/322) by [@babyakd](https://github.com/babyakd)
+- Rescue JSON::ParserError in object_address_for. [#321](https://github.com/splitwise/super_diff/pull/321) by [@lyn1dev](https://github.com/lyn1dev)
 
 ### Other changes
 - Fixed "Using parts of SuperDiff directly" documentation. [#313](https://github.com/splitwise/super_diff/pull/313)
