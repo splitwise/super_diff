@@ -10,6 +10,10 @@ It takes maintainers time and effort to review and integrate contributions. But 
 
 You may use whatever tools you would like to contribute to the code, **provided** that there is a human in the loop. You **must** read and understand all changes before submitting them for review. You should be prepared to discuss any of your changes.
 
+### "Good first issue"
+
+Issues with the label "Good first issue" are marked as such to help first-time contributors learn the codebase, make meaningful changes with limited scope, and hopefully become recurring contributors. Using AI to fix these issues runs contrary to these goals, and is therefore **not permitted**.
+
 ## Disclosure
 
 Indicate in your PR and commits if you have used AI substantially to create them. For example, use a `Co-authored-by:` or `Assisted-by:` trailer in your commit messages.
