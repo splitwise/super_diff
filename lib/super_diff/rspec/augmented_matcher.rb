@@ -28,7 +28,7 @@ module SuperDiff
       protected
 
       def build_failure_message(negated:)
-        matcher_text_builder.call(negated: negated)
+        matcher_text_builder.call(actual: actual_for_matcher_text, negated: negated)
       end
 
       def matcher_text_builder
@@ -42,7 +42,6 @@ module SuperDiff
 
       def matcher_text_builder_args
         {
-          actual: actual_for_matcher_text,
           expected_for_failure_message: expected_for_failure_message,
           expected_for_description: expected_for_description,
           expected_action_for_failure_message:
