@@ -1,0 +1,21 @@
+# SuperDiff AI Policy
+
+SuperDiff's AI policy borrows from [Difftastic's](https://github.com/Wilfred/difftastic/blob/73772cae1be347af12d8628220679253bab589d8/AI_POLICY.md), which in turn is based on [LLVM's](https://llvm.org/docs/AIToolPolicy.html).
+
+## In general
+
+You may use whatever tools you would like to contribute to the code, **provided** that there is a human in the loop. You **must** read and understand all changes before submitting them for review. You should be prepared to discuss any of your changes.
+
+## Disclosure
+
+Indicate in your PR and commits if you have used AI substantially to create them.
+
+## Communication
+
+Content written for other contributors (such as issues, PRs, and comments) **must** be written by a human. (You may use AI to translate or proofread your writing.)
+
+You may cite generated text, but you must label it and separate it from your own writing. Quotation and "details" sections are acceptable methods of separation.
+
+## Licensing
+
+As with non-generated code, contributions are governed by this repository's [license](LICENSE.md).
