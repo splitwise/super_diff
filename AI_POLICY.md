@@ -8,7 +8,7 @@ You may use whatever tools you would like to contribute to the code, **provided*
 
 ## Disclosure
 
-Indicate in your PR and commits if you have used AI substantially to create them.
+Indicate in your PR and commits if you have used AI substantially to create them. For example, use a `Co-authored-by:` or `Assisted-by:` trailer in your commit messages.
 
 ## Communication
 
