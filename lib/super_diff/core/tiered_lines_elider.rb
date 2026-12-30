@@ -114,7 +114,9 @@ module SuperDiff
 
         if total_size_before_eliding > maximum
           if maximum.positive?
-            set_of_boxes.find do |boxes|
+            # Enclosing lines can exceed the budget even after every complete
+            # sibling is folded. Keep the largest saving in that case.
+            set_of_boxes.find(-> { set_of_boxes.last }) do |boxes|
               total_size_after_eliding =
                 total_size_before_eliding -
                 boxes.sum { |box| box.range.size - SIZE_OF_ELISION }

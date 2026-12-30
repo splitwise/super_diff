@@ -3,6 +3,29 @@
 require 'spec_helper'
 
 RSpec.describe SuperDiff::Core::TieredLinesElider, type: :unit do
+  it 'elides complete siblings when the enclosing lines alone exceed the maximum' do
+    components =
+      Array.new(5) do |i|
+        {
+          'name' => "lib#{i}",
+          'licenses' => [{ 'license' => { 'id' => 'Ruby' } }]
+        }
+      end
+    changed = components.dup
+    changed[2] = components[2].merge('name' => 'LIB2')
+
+    diff =
+      with_configuration(
+        diff_elision_enabled: true,
+        diff_elision_maximum: 3
+      ) do
+        SuperDiff.diff({ 'components' => components }, { 'components' => changed })
+      end
+
+    expect(diff).to include('components', 'lib2', 'LIB2', '# ...')
+    expect(diff).not_to match(/lib[0134]/)
+  end
+
   context 'and the gem is configured with :diff_elision_maximum' do
     context 'and :diff_elision_maximum is more than 0' do
       context 'and the line tree contains a section of noops that does not span more than the maximum' do
