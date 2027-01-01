@@ -3,7 +3,11 @@
 Want to make a change to this project?
 Great! Here's how you do that.
 
-## 1. Install dependencies
+## 1. Read the rules
+
+Read our [Code of Conduct](/CODE_OF_CONDUCT.md) and [AI contribution policy](/AI_POLICY.md).
+
+## 2. Install dependencies
 
 First, [create a fork of the SuperDiff repo](https://github.com/splitwise/super_diff/fork)
 and clone it to your computer.
@@ -17,7 +21,7 @@ which ensures all code is formatted whenever a commit is pushed:
 bin/setup
 ```
 
-## 2. Make a new branch
+## 3. Make a new branch
 
 It's best to follow [GitHub Flow][github-flow] when working on this repo.
 Start by making a new branch to hold your changes:
@@ -28,13 +32,13 @@ git checkout -b <name of your branch>
 
 [github-flow]: https://docs.github.com/en/get-started/using-github/github-flow
 
-## 3. Understand the codebase
+## 4. Understand the codebase
 
 Some architectural documents have been provided
 to aid you in understanding the codebase.
 You might find the guide on [how SuperDiff works](./architecture/how-super-diff-works.md) to be helpful, for example.
 
-## 4. Write and run tests
+## 5. Write and run tests
 
 All code is backed by tests,
 so if you want to submit a pull request,
@@ -62,7 +66,7 @@ bin/rspec spec/integration/...
 bin/rspec spec/unit/...
 ```
 
-## 5. Run the linter
+## 6. Run the linter
 
 Code is linted and formatted using Rubocop.
 so [make sure that's set up in your editor][rubocop-editors].
@@ -79,7 +83,7 @@ whenever you push a commit.
 
 [rubocop-editors]: https://docs.rubocop.org/rubocop/integration_with_other_tools.html#editor-integration
 
-## 6. (Optional) Update the documentation
+## 7. (Optional) Update the documentation
 
 If there's any part of this documentation that you wish to update,
 then in a free terminal session, run:
@@ -95,7 +99,7 @@ and are written in Markdown.
 Thanks to the command above,
 updating any of these files will automatically be reflected in the preview.
 
-## 7. Submit a pull request
+## 8. Submit a pull request
 
 When you're done,
 push your branch
