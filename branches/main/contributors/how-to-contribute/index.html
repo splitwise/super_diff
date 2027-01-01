@@ -501,63 +501,72 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#1-install-dependencies" class="md-nav__link">
+  <a href="#1-read-the-rules" class="md-nav__link">
     <span class="md-ellipsis">
-      1. Install dependencies
+      1. Read the rules
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#2-make-a-new-branch" class="md-nav__link">
+  <a href="#2-install-dependencies" class="md-nav__link">
     <span class="md-ellipsis">
-      2. Make a new branch
+      2. Install dependencies
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#3-understand-the-codebase" class="md-nav__link">
+  <a href="#3-make-a-new-branch" class="md-nav__link">
     <span class="md-ellipsis">
-      3. Understand the codebase
+      3. Make a new branch
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#4-write-and-run-tests" class="md-nav__link">
+  <a href="#4-understand-the-codebase" class="md-nav__link">
     <span class="md-ellipsis">
-      4. Write and run tests
+      4. Understand the codebase
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#5-run-the-linter" class="md-nav__link">
+  <a href="#5-write-and-run-tests" class="md-nav__link">
     <span class="md-ellipsis">
-      5. Run the linter
+      5. Write and run tests
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#6-optional-update-the-documentation" class="md-nav__link">
+  <a href="#6-run-the-linter" class="md-nav__link">
     <span class="md-ellipsis">
-      6. (Optional) Update the documentation
+      6. Run the linter
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#7-submit-a-pull-request" class="md-nav__link">
+  <a href="#7-optional-update-the-documentation" class="md-nav__link">
     <span class="md-ellipsis">
-      7. Submit a pull request
+      7. (Optional) Update the documentation
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-submit-a-pull-request" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. Submit a pull request
     </span>
   </a>
   
@@ -727,7 +736,9 @@
 <h1 id="how-to-contribute">How to Contribute</h1>
 <p>Want to make a change to this project?
 Great! Here&rsquo;s how you do that.</p>
-<h2 id="1-install-dependencies">1. Install dependencies</h2>
+<h2 id="1-read-the-rules">1. Read the rules</h2>
+<p>Read our <a href="/CODE_OF_CONDUCT.md">Code of Conduct</a> and <a href="/AI_POLICY.md">AI contribution policy</a>.</p>
+<h2 id="2-install-dependencies">2. Install dependencies</h2>
 <p>First, <a href="https://github.com/splitwise/super_diff/fork">create a fork of the SuperDiff repo</a>
 and clone it to your computer.</p>
 <p>Next, run the following command in the resulting directory
@@ -736,16 +747,16 @@ This will also install a Git hook
 which ensures all code is formatted whenever a commit is pushed:</p>
 <div class="highlight"><pre><span></span><code>bin/setup
 </code></pre></div>
-<h2 id="2-make-a-new-branch">2. Make a new branch</h2>
+<h2 id="3-make-a-new-branch">3. Make a new branch</h2>
 <p>It&rsquo;s best to follow <a href="https://docs.github.com/en/get-started/using-github/github-flow">GitHub Flow</a> when working on this repo.
 Start by making a new branch to hold your changes:</p>
 <div class="highlight"><pre><span></span><code>git checkout -b &lt;name of your branch&gt;
 </code></pre></div>
-<h2 id="3-understand-the-codebase">3. Understand the codebase</h2>
+<h2 id="4-understand-the-codebase">4. Understand the codebase</h2>
 <p>Some architectural documents have been provided
 to aid you in understanding the codebase.
 You might find the guide on <a href="../architecture/how-super-diff-works/">how SuperDiff works</a> to be helpful, for example.</p>
-<h2 id="4-write-and-run-tests">4. Write and run tests</h2>
+<h2 id="5-write-and-run-tests">5. Write and run tests</h2>
 <p>All code is backed by tests,
 so if you want to submit a pull request,
 make sure to update the existing tests or write new ones as you find necessary.</p>
@@ -765,7 +776,7 @@ but you can also run them at any time:</p>
 <div class="highlight"><pre><span></span><code>bin/rspec spec/integration/...
 bin/rspec spec/unit/...
 </code></pre></div>
-<h2 id="5-run-the-linter">5. Run the linter</h2>
+<h2 id="6-run-the-linter">6. Run the linter</h2>
 <p>Code is linted and formatted using Rubocop.
 so <a href="https://docs.rubocop.org/rubocop/integration_with_other_tools.html#editor-integration">make sure that&rsquo;s set up in your editor</a>.
 If you don&rsquo;t want to do this,
@@ -775,7 +786,7 @@ you can also fix any lint violations by running:</p>
 <p>Provided that you ran <code>bin/setup</code> above,
 any code you&rsquo;ve changed will also be linted
 whenever you push a commit.</p>
-<h2 id="6-optional-update-the-documentation">6. (Optional) Update the documentation</h2>
+<h2 id="7-optional-update-the-documentation">7. (Optional) Update the documentation</h2>
 <p>If there&rsquo;s any part of this documentation that you wish to update,
 then in a free terminal session, run:</p>
 <div class="highlight"><pre><span></span><code>poetry run mkdocs serve
@@ -785,7 +796,7 @@ then in a free terminal session, run:</p>
 and are written in Markdown.
 Thanks to the command above,
 updating any of these files will automatically be reflected in the preview.</p>
-<h2 id="7-submit-a-pull-request">7. Submit a pull request</h2>
+<h2 id="8-submit-a-pull-request">8. Submit a pull request</h2>
 <p>When you&rsquo;re done,
 push your branch
 and create a new pull request.
