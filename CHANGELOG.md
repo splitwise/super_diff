@@ -11,6 +11,7 @@
 - Fixed "Using parts of SuperDiff directly" documentation. [#313](https://github.com/splitwise/super_diff/pull/313)
 - Allow diff-lcs 2. [#317](https://github.com/splitwise/super_diff/pull/317) by [@andrewfader](https://github.com/andrewfader)
 - Upgrade development Node and Python. [#320](https://github.com/splitwise/super_diff/pull/320)
+- Add AI contribution policy. [#324](https://github.com/splitwise/super_diff/pull/324)
 
 ## 0.19.0 - 2026-05-01
 
